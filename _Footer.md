@@ -1,1 +1,1 @@
-![](https://github.com/DHR-Health/py835/blob/main/misc/DHR-Health-Logo.png)
+<img src="https://github.com/DHR-Health/py835/blob/main/misc/DHR-Health-Logo.png" width="35%">
